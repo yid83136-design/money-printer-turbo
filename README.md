@@ -1,3 +1,5 @@
+[![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](https://github.com/the-shop/mitnc/blob/v1.1/LICENSE)
+
 <!--
 个人部署版说明
 本仓库是基于 MoneyPrinterTurbo（MIT 许可）的个人部署版本：
